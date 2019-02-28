@@ -91,6 +91,42 @@ Different operating systems for the Jenkins master will also allow for different
 
 Additionally, to easily prevent a $JENKINS_HOME folder from becoming bloated, make it mandatory for jobs to discard build records after a specific time period has passed and/or after a specific number of builds have been run. This policy can be set on a job’s configuration page.
 
+### Anatomy of a $JENKINS_HOME:
+* TODO
+
+### Choosing a backup strategy:
+* TODO
+
+### Resilient Jenkins Architecture:
+* TODO
+
+### Architecting for Manageability:
+* TODO
+
+### Troubleshooting for Stability
+* TODO
+* Using the Jenkins Metrics Plugin
+
+### Continuous Delivery with Jenkins Pipeline
+* TODO
+
+### Artifact traceability with fingerprinting
+* TODO
+
+### Pipeline DSL Keywords
+* Pipeline DSL Keywords
+
+
+### Virtualization
+*TODO
+
+### Containers
+Containerization is an alternative approach to virtualization, such that the elimination of hardware virtualization layers and direct execution "on the metal" allow containers to be "light-weight" and not suffer from some of the performance issues of traditional VMs.
+
+![Container versus Virtual Machine](https://go.cloudbees.com/docs/cloudbees-documentation/cookbook/resources/ch06/container_vs_vm.jpg)
+
+### Docker
+![Automating application releases with Docker](https://go.cloudbees.com/docs/cloudbees-documentation/cookbook/resources/ch06/docker-publish-pipeline.png)
 
 Notes from this link:
 https://go.cloudbees.com/docs/cloudbees-documentation/cookbook/book.html
