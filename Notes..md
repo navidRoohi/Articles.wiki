@@ -1,15 +1,14 @@
-[ Certified Jenkins Engineer ]
-  [ Distributed Builds ]
-    Nodes with specific configurations can be tagged that pipeline steps to that configuration are directed to that node- 
-    in most cases Artifact, progress reports, build results send back to master repository
-    One master can manage 99 agent max
-    Master / Agent communication is via SSH(preferred) or JNLP(TCP or HTTP)
-    Agent should be &quot;fungible&quot;(replaceable). means, the local configuration on agent should be kept to a minumum and global configuration on master shoud be preferred.
+## [ Certified Jenkins Engineer ]
+###   [ Distributed Builds ]
+* Nodes with specific configurations can be tagged that pipeline steps to that configuration are directed to that node- 
+* in most cases Artifact, progress reports, build results send back to master repository
+* One master can manage 99 agent max
+* Master / Agent communication is via SSH(preferred) or JNLP(TCP or HTTP)
+* Agent should be &quot;fungible&quot;(replaceable). means, the local configuration on agent should be kept to a minumum and global configuration on master shoud be preferred.
 
-  [ Security ]
-    Authentication vs Authorization
-    Authentication is process of verifying who you are.
-    Authorization is the process of determining what you are allowed to do.
+###   [ Security ]
+*     Authentication is process of verifying who you are.
+*     Authorization is the process of determining what you are allowed to do.
 
   [ Testing ]
     build.xml -&gt; means this project used ant--- if it was pom.xml -&gt; then maven
