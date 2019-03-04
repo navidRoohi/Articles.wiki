@@ -9,3 +9,8 @@ Jenkins.instance.doQuietDown();>
 
 
 Output is logged to the Jenkins log file. For Debian based users, this is /var/log/jenkins/jenkins.log
+
+
+# **Parallelism and Distributed Builds with Jenkins**
+
+// TODO
