@@ -1,6 +1,6 @@
 # **Post-initialization script**
 
-You can create a Groovy script file <$JENKINS_HOME/init.groovy>, or any .groovy file in the directory <$JENKINS_HOME/init.groovy.d/>, to run some additional things right after Jenkins starts up. This script can access classes in Jenkins and all the plugins. So for example, you can write something like:
+You can create a Groovy script file `$JENKINS_HOME/init.groovy`, or any .groovy file in the directory <$JENKINS_HOME/init.groovy.d/>, to run some additional things right after Jenkins starts up. This script can access classes in Jenkins and all the plugins. So for example, you can write something like:
 
 <import jenkins.model.Jenkins;
 
