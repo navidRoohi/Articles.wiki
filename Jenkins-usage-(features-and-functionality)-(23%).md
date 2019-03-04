@@ -12,8 +12,14 @@ Output is logged to the Jenkins log file. For Debian based users, this is /var/l
 
 
 # **Parallelism and Distributed Builds with Jenkins**
-
+https://www.cloudbees.com/blog/parallelism-and-distributed-builds-jenkins
 // TODO
+
 
 **# Features controlled by system properties**
 // TODO
+https://wiki.jenkins.io/display/JENKINS/Features+controlled+by+system+properties
+
+# **Distributed builds**
+//TODO
+https://wiki.jenkins.io/display/JENKINS/Distributed+builds
